@@ -1,25 +1,23 @@
-# m1kuStark
+[![m1kuStark · K 线模拟训练与蜡烛图笔记](./studio.png)](https://github.com/m1kuStark/a-share-kline-trainer)
 
-我在这里开发 K 线学习与模拟训练工具，也整理蜡烛图的学习笔记。
+看完一张走势图，很容易说出哪里该买、哪里该卖。把右边遮住呢？我做了一个训练器来练习这种判断，也把学过的蜡烛图形态整理成了笔记。
 
-## A 股 K 线训练器
+## [A 股 K 线训练器](https://github.com/m1kuStark/a-share-kline-trainer)
 
-读取本机通达信日线数据，逐日推进行情，练习下单、画线和复盘。支持开盘/收盘阶段、条件单、训练录像与历史成绩，训练数据保存在本地。
+**[下载 Windows 版](https://github.com/m1kuStark/a-share-kline-trainer/releases/latest)**　·　[38 秒演示（MP4）](https://github.com/m1kuStark/a-share-kline-trainer/releases/download/v1.4.0/Kline-v1.4.0-Next-Bar.mp4)　·　[第一次训练](https://github.com/m1kuStark/a-share-kline-trainer/blob/main/docs/user/README.md)
 
-[项目源码](https://github.com/m1kuStark/a-share-kline-trainer) · [下载 Windows 版](https://github.com/m1kuStark/a-share-kline-trainer/releases/latest) · [使用指南](https://github.com/m1kuStark/a-share-kline-trainer/blob/main/docs/user/README.md)
+用本机通达信日线练习模拟交易。按空格推进到下一天，也可以分开盘、收盘做两次判断。练完回放录像，看看自己在哪一根 K 线上改了主意。
 
-Vue 3 · TypeScript · Fastify · SQLite
+**v1.4.0 · 公式 IDE**　把常用指标写进训练器，先校验，再预览，确认图形和信号后带进训练。
 
-![训练界面，使用独立测试数据](https://raw.githubusercontent.com/m1kuStark/a-share-kline-trainer/main/docs/verification/2026-10/GITHUB-HEALTH-01/training-example.png)
+[![训练示例：同一时间轴上的日 K、成交量和 MACD，右侧为模拟账户和下单区](https://raw.githubusercontent.com/m1kuStark/a-share-kline-trainer/v1.4.0/docs/user/images/training-example.png)](https://github.com/m1kuStark/a-share-kline-trainer/releases/tag/v1.4.0)
 
-## KandleLine Tech
+## [KandleLine Tech](https://github.com/m1kuStark/KandleLine_Tech)
 
-整理蜡烛图形态、出现背景、确认条件和失效条件的学习网站。支持搜索、收藏、个人笔记和本地案例图片，下载后直接用浏览器打开 `index.html`。
+我的蜡烛图学习笔记。按形态查找案例，记录它出现前的走势、后续确认条件和失效情形。支持收藏、个人笔记和本地配图，下载后用浏览器打开 `index.html` 即可。
 
-[项目源码与使用说明](https://github.com/m1kuStark/KandleLine_Tech)
+---
 
-HTML · CSS · JavaScript
+训练器使用 Vue 3、TypeScript、Fastify 和 SQLite；笔记站使用 HTML、CSS 和 JavaScript。
 
-## 反馈
-
-使用中发现问题，可以在对应项目的 Issues 中反馈。请附上版本、复现步骤和报错信息，避免上传个人交易记录。
+遇到问题，可以从训练器侧栏「反馈」提交，或在对应项目的 Issues 留言。请勿附上账户信息、交易记录或私有公式。
